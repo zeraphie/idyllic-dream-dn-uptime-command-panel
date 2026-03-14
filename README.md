@@ -1,2 +1,2 @@
-# idyllic-dream-dn-uptime-command-panel
-Idyllic Dream command panel solution
+# Helpers for Idyllic Dream in FF14
+https://github.com/zeraphie/idyllic-dream-helpers/issues/1
